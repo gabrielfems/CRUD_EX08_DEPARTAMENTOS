@@ -10,6 +10,7 @@ import lombok.Setter;
 @Setter
 public class Departamentos {
 
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
