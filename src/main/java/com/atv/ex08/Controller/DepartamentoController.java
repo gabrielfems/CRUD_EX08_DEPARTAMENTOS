@@ -43,4 +43,5 @@ public class DepartamentoController {
         service.deletarDepartamento(id);
         return ResponseEntity.noContent().build();
     }
+
 }
